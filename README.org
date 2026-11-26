@@ -7,10 +7,10 @@
 
 The starting point for BISOS static sites. A site's pages come from a /content tree/ on the file system,
 =content/tree/=, in the model of the ByStar Plone 3 ContentTree; [[https://astro.build][Astro]] builds
-them into static HTML that nginx serves as =http://<name>.here=. Bodies are HTML, or LaTeX converted by
+them into static HTML that nginx serves as =http://<name>.internal=. Bodies are HTML, or LaTeX converted by
 HeVeA; right-to-left languages (Persian, Arabic, Hebrew) are supported throughout.
 
-This repository is itself such a site, =http://astroStarter.here=, whose tree documents the model. Copy
+This repository is itself such a site, =http://astroStarter.internal=, whose tree documents the model. Copy
 it to start a new site. It succeeds =bisos-web/gatsby-starter-bystar-nestedSidebar= (BISOS moved from
 Gatsby to Astro on 2026-10-17).
 
@@ -20,7 +20,7 @@ Gatsby to Astro on 2026-10-17).
 astro-starter-bystar/
   README.org
   astroProc.spcs     the site's process; planted on bisos.webCap's astroProc seed
-  cbm/               the capability: CBS, assemble, nginx vhost, .here dns entry
+  cbm/               the capability: CBS, assemble, nginx vhost, .internal dns entry
   content/tree/      the content tree: the site's pages (engine-neutral)
   content/bin/       site-specific content scripts; each writes content/data/<x>.json
   content/siteStyle/ optional: logo.html for the header
@@ -89,7 +89,7 @@ by class so an island's global CSS (e.g. Bootstrap) cannot restyle it.
 * Starting a Site
 
 1. Copy this repository (a new repo, or a directory in a BXO).
-2. Register its port, =.here= address and dev port in =bisos.banna= (=tcpPorts.py=).
+2. Register its port, =.internal= address and dev port in =bisos.banna= (=tcpPorts.py=).
 3. In =astroProc.spcs=, set =fqdn= and the dev port name; in =cbm/=, rename =astroStarter= in the file
    names and contents, and set the stable path of =site/dist/= in the vhost.
 4. Replace =content/tree/= with the site's tree, or import a Plone 3 ContentTree:
@@ -119,7 +119,7 @@ are rendered at build time; the small-screen navigation folds with =<details>=.
 
 * Sites Built From It
 
-- =platform.here= --- =bxObjects/bro_rawBisos/bro_rawBisosPlatform/web/astro=: data-driven pages from
+- =platform.internal= --- =bxObjects/bro_rawBisos/bro_rawBisosPlatform/web/astro=: data-driven pages from
   =content/bin/= scripts (the platform's layers and capabilities) next to fixed pages.
 
 # Local Variables:

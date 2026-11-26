@@ -26,10 +26,13 @@ Note to a fresh Claude: this file is intentionally sparse at project start.
 Fill in the sections below when asked to update, following the structure provided.
 
 * Current State
+- 2026-11-26 (from a bisos-pip/b session): every =<name>.here= in this repo is now =<name>.internal=
+  (=.here= is an https-only gTLD in Chrome; bisos-pip/banna AI-WorkPlan.org Stage 4, banna's
+  =tcpPorts.hereFqdn=). Text renamed, not tested here; AI-WorkPlan.org keeps =.here= as history.
   Not yet written up in full; this records only the change of 2026-10-21.
   - Boxed (folder) tabs: =site/src/styles/site.css= gives each top tab its own box, so a label of
     several words reads as one tab. Applied the same day to every site copied from this starter
-    (csPlayer-webUi, platform.here, libre-halaal.org.here). Uncommitted at the time of writing.
+    (csPlayer-webUi, platform.internal, libre-halaal.org.internal). Uncommitted at the time of writing.
 
   - *The LCNT Library (2026-11-14):* an optional Library tab fed by the lcnt =localWeb= export:
     =content/tree/library/=, the layout and =contentTree.mjs= hooks (page parameter =layoutBare=), =.gitignore=
@@ -40,7 +43,7 @@ Fill in the sections below when asked to update, following the structure provide
   [Key components, file structure, entry points]
 
 * What Works
-  - Boxed tabs (2026-10-21): =siteBuild= 9 pages; astroStarter.here 200 at =/=, 404 for a missing page;
+  - Boxed tabs (2026-10-21): =siteBuild= 9 pages; astroStarter.internal 200 at =/=, 404 for a missing page;
     the served CSS has the rule; a headless Chrome screenshot of the header, the RTL tab group (فارسی)
     boxed as well.
 
