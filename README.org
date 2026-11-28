@@ -112,8 +112,8 @@ by class so an island's global CSS (e.g. Bootstrap) cannot restyle it.
 
 * Requirements
 
-Node 22.22 or newer and npm (the =reactPlus= capability); Astro 7.3.8 is pinned by
-=site/package-lock.json=. HeVeA (Debian =hevea=) and bxtex's HeVeA macros (=bxlcnt=) for =pageLcnt=
+Node 22.22 or newer and npm (nvm, through bisos.webCap's =astroSite-sbom.pcs=); Astro 7.3.8 is pinned by
+=site/package-lock.json=. HeVeA (Debian =hevea=, also from =astroSite-sbom.pcs=) and bxtex's HeVeA macros (=bxlcnt=) for =pageLcnt=
 pages. =bisos.webCap= (=astroProc=, =contentTree=). No React and no client-side JavaScript: the pages
 are rendered at build time; the small-screen navigation folds with =<details>=.
 
